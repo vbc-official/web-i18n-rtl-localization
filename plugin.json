@@ -1,0 +1,17 @@
+{
+  "name": "web-i18n-rtl-localization",
+  "displayName": "Frontend Internationalization, Pluralization, and RTL Support (Đa ngôn ngữ Frontend, Số nhiều và Hỗ trợ Giao diện RTL)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-i18n-rtl-localization",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Frontend Internationalization, Pluralization, and RTL Support | Đa ngôn ngữ Frontend, Số nhiều và Hỗ trợ Giao diện RTL - Kiến trúc ứng dụng web đa ngôn ngữ với định dạng ICU",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-i18n-rtl-localization (Đa ngôn ngữ Frontend, Số nhiều và Hỗ trợ Giao diện RTL) to my current task",
+    "Validate inputs and checklist for web-i18n-rtl-localization"
+  ]
+}
